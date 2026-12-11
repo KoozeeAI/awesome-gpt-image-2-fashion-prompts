@@ -21,16 +21,11 @@ Explore prompts by the fashion product featured in each case.
 - [Futuristic Black Performance Sneaker Ad](../cases/futuristic-black-performance-sneaker-ad.md)
 - [Y2K Sneaker Fashion Editorial](../cases/y2k-sneaker-fashion-editorial.md)
 
-### Handbag (1)
-
-- [Luxury Handbag Cinematic Product Commercial](../cases/luxury-handbag-cinematic-product-commercial.md)
-
-### Full Outfit (10)
+### Full Outfit (9)
 
 - [90s Grunge Layered Outfit Editorial](../cases/90s-grunge-layered-outfit-editorial.md)
 - [Cobalt Tailored Set Summer Editorial](../cases/cobalt-tailored-set-summer-editorial.md)
 - [Emerald Cable Knit Couture Editorial](../cases/emerald-cable-knit-couture-editorial.md)
-- [Korean Outfit Board Catalog Animation](../cases/korean-outfit-board-catalog-animation.md)
 - [Layered Knit Full-Body Fashion Editorial](../cases/layered-knit-full-body-fashion-editorial.md)
 - [Leather Jacket Street Style Editorial](../cases/leather-jacket-street-style-editorial.md)
 - [Luxury Menswear Half-Zip Campaign Editorial](../cases/luxury-menswear-half-zip-campaign-editorial.md)

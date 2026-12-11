@@ -32,10 +32,6 @@ Explore prompts by their intended fashion use case.
 
 - [Luxury Tailored Outfit Fashion Campaign](../cases/luxury-tailored-outfit-fashion-campaign.md)
 
-### Luxury handbag product commercial (1)
-
-- [Luxury Handbag Cinematic Product Commercial](../cases/luxury-handbag-cinematic-product-commercial.md)
-
 ### Luxury haute couture magazine-cover editorial with specified knit sweater, pleated skirt, and coordinated accessories (1)
 
 - [Emerald Cable Knit Couture Editorial](../cases/emerald-cable-knit-couture-editorial.md)
@@ -59,10 +55,6 @@ Explore prompts by their intended fashion use case.
 ### Outfit editorial collage with a matching flat-lay moodboard (1)
 
 - [Outfit of the Day Fashion Collage Poster](../cases/outfit-of-the-day-fashion-collage-poster.md)
-
-### Outfit-board infographic with synchronized 360° garment, footwear, and accessory showcase in a luxury catalog motion presentation (1)
-
-- [Korean Outfit Board Catalog Animation](../cases/korean-outfit-board-catalog-animation.md)
 
 ### Premium cinematic sports footwear product advertising with hero sneaker fidelity (1)
 

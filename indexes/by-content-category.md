@@ -8,10 +8,6 @@ Explore prompts by their primary fashion output type.
 
 - [Futuristic Black Performance Sneaker Ad](../cases/futuristic-black-performance-sneaker-ad.md)
 
-### Product Commercial (1)
-
-- [Luxury Handbag Cinematic Product Commercial](../cases/luxury-handbag-cinematic-product-commercial.md)
-
 ### Fashion Editorial (14)
 
 - [90s Grunge Layered Outfit Editorial](../cases/90s-grunge-layered-outfit-editorial.md)
@@ -44,10 +40,6 @@ Explore prompts by their primary fashion output type.
 - [Luxury Travel Jumpsuit Fashion Portrait](../cases/luxury-travel-jumpsuit-fashion-portrait.md)
 - [Pakistani Embroidered Outfit Fashion Portrait](../cases/pakistani-embroidered-outfit-fashion-portrait.md)
 - [Ruby Velvet Evening Gown Editorial](../cases/ruby-velvet-evening-gown-editorial.md)
-
-### Creative Fashion Video (1)
-
-- [Korean Outfit Board Catalog Animation](../cases/korean-outfit-board-catalog-animation.md)
 
 ### Not specified (1)
 

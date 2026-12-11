@@ -1,5 +1,5 @@
 {
-  "case_count": 28,
+  "case_count": 26,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -123,17 +123,6 @@
       "title": "Futuristic Black Performance Sneaker Ad"
     },
     {
-      "content_category": "Creative Fashion Video",
-      "fashion_use_case": "Outfit-board infographic with synchronized 360° garment, footwear, and accessory showcase in a luxury catalog motion presentation",
-      "filename": "korean-outfit-board-catalog-animation.md",
-      "media_type": "Video",
-      "normalized_model_key": "gpt-image-2",
-      "product_category": "Full Outfit",
-      "raw_model": "GPT Image 2",
-      "source_path": "cases/korean-outfit-board-catalog-animation.md",
-      "title": "Korean Outfit Board Catalog Animation"
-    },
-    {
       "content_category": "Fashion Editorial",
       "fashion_use_case": "Luxury editorial full-body styling with realistic fabric and coordinated outfit presentation",
       "filename": "layered-knit-full-body-fashion-editorial.md",
@@ -154,17 +143,6 @@
       "raw_model": "GPT Image 2",
       "source_path": "cases/leather-jacket-street-style-editorial.md",
       "title": "Leather Jacket Street Style Editorial"
-    },
-    {
-      "content_category": "Product Commercial",
-      "fashion_use_case": "Luxury handbag product commercial",
-      "filename": "luxury-handbag-cinematic-product-commercial.md",
-      "media_type": "Video",
-      "normalized_model_key": "gpt-image-2",
-      "product_category": "Handbag",
-      "raw_model": "GPT Image 2",
-      "source_path": "cases/luxury-handbag-cinematic-product-commercial.md",
-      "title": "Luxury Handbag Cinematic Product Commercial"
     },
     {
       "content_category": "Fashion Editorial",

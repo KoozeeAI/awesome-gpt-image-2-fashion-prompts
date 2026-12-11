@@ -41,11 +41,10 @@ GPT Image 2 is an AI image generation model. In fashion workflows, it can suppor
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 28 |
+| Total Prompts | 26 |
 | Image Prompts | 26 |
-| Video Prompts | 2 |
-| Product Categories | 7 |
-| Fashion Use Cases | 28 |
+| Product Categories | 6 |
+| Fashion Use Cases | 26 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -453,48 +452,7 @@ The background transitions from deep charcoal to black with a subtle architectur
 
 ---
 
-### No. 12: Korean Outfit Board Catalog Animation
-
-#### ▶️ Video Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/amplify_video_thumb/2101148034981875712/img/Lb8TtAzos4Csy5Xc.jpg" width="460" alt="Korean Outfit Board Catalog Animation">
-</div>
-
-**[Watch original video →](https://x.com/AIwithkhan/status/2101148067458347258)**
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Full Outfit · Outfit-board infographic with synchronized 360° garment, footwear, and accessory showcase in a luxury catalog motion presentation · Video.
-
-#### 💬 Prompt Preview
-
-```
-Korean outfit style board
-
-Using GPT Image 2 and Seedance 2.5
-
-Prompt :
-
-Create a clean, premium 8-second fashion infographic animation based on the outfit-board layout. The entire composition remains visible on a white minimalist background.The female model on the right begins a smooth 360° rotation on her vertical axis, like a fashion showcase turntable. Her movement is elegant and continuous, maintaining natural posture and realistic cloth physics. Hair, skirt straps, and accessories react subtly to motion. At the exact same time, every item displayed inside the numbered boxes rotates synchronously:Necklace rotates slowly in 3D, revealing chain depth and pendant details. Hair bow spins gracefully around its center.Handhel d gaming console rotates on its vertical axis like a product commercial.Cargo mini skirt rotates 360° to showcase front, side, and back views.Platform boots rotate together like luxury product display renders. Black off-shoulder top rotates smoothly to reveal full
-```
-...
-
-**[View full prompt →](./cases/korean-outfit-board-catalog-animation.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT Image 2
-- **Media Type:** Video
-- **Fashion Use Case:** Outfit-board infographic with synchronized 360° garment, footwear, and accessory showcase in a luxury catalog motion presentation
-- **Content Category:** Creative Fashion Video
-- **Product Category:** Full Outfit
-- **Creator:** Smiling Khan (@AIwithkhan)
-- **Source:** [View original source](https://x.com/AIwithkhan/status/2101148067458347258)
-
----
-
-### No. 13: Layered Knit Full-Body Fashion Editorial
+### No. 12: Layered Knit Full-Body Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -530,7 +488,7 @@ Photorealistic fashion photography, luxury editorial aesthetic, natural skin tex
 
 ---
 
-### No. 14: Leather Jacket Street Style Editorial
+### No. 13: Leather Jacket Street Style Editorial
 
 #### 🖼️ Result Preview
 
@@ -569,51 +527,7 @@ Natural bright daytime sunlight, realistic shadows, soft highlights, slightly wa
 
 ---
 
-### No. 15: Luxury Handbag Cinematic Product Commercial
-
-#### ▶️ Video Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/amplify_video_thumb/2086293393844654080/img/4w_jVx18ud-buEvj.jpg" width="460" alt="Luxury Handbag Cinematic Product Commercial">
-</div>
-
-**[Watch original video →](https://x.com/Soaima_Ai/status/2086293419140223370)**
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Handbag · Luxury handbag product commercial · Video.
-
-#### 💬 Prompt Preview
-
-```
-Ultra-Luxury Handbag Fashion Commercial
-Style: Ultra-luxury fashion commercial, cinematic macro cinematography, glossy burgundy patent leather, premium studio lighting, shallow depth of field, elegant cinematic reflections, 4K UHD, photorealistic textures, sophisticated luxury aesthetic, slow and graceful camera movement, 24fps.
-
-Scene 1 — Abstract Beginning | 0–3s
-
-Extreme macro close-up of glossy burgundy patent leather flowing smoothly like liquid waves. Soft studio light slowly glides across the curved surface, creating refined highlights and cinematic reflections. The handbag remains completely unrecognizable at first, creating a sense of mystery, exclusivity, and luxury. Slow, elegant cinematic camera movement with extremely shallow depth of field.
-
-Scene 2 — Crafted to Perfection | 3–6s
-
-Transition into detailed macro shots showcasing the handbag’s exquisite craftsmanship. Focus on flawless stitching, perfectly polished leather edges, precise construction, and the refined strap
-```
-...
-
-**[View full prompt →](./cases/luxury-handbag-cinematic-product-commercial.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT Image 2
-- **Media Type:** Video
-- **Fashion Use Case:** Luxury handbag product commercial
-- **Content Category:** Product Commercial
-- **Product Category:** Handbag
-- **Creator:** Soaima (@Soaima_Ai)
-- **Source:** [View original source](https://x.com/Soaima_Ai/status/2086293419140223370)
-
----
-
-### No. 16: Luxury Menswear Half-Zip Campaign Editorial
+### No. 14: Luxury Menswear Half-Zip Campaign Editorial
 
 #### 🖼️ Result Preview
 
@@ -663,7 +577,7 @@ No artificial face enhancement, no AI-looking skin, no facial reconstruction and
 
 ---
 
-### No. 17: Luxury Streetwear Fashion Editorial
+### No. 15: Luxury Streetwear Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -706,7 +620,7 @@ She sits confidently on a beautifully sculpted oversized black leather d
 
 ---
 
-### No. 18: Luxury Tailored Outfit Fashion Campaign
+### No. 16: Luxury Tailored Outfit Fashion Campaign
 
 #### 🖼️ Result Preview
 
@@ -761,7 +675,7 @@ HAIR:
 
 ---
 
-### No. 19: Luxury Travel Jumpsuit Fashion Portrait
+### No. 17: Luxury Travel Jumpsuit Fashion Portrait
 
 #### 🖼️ Result Preview
 
@@ -795,7 +709,7 @@ She is holding the handle of a premium brown designer-style rolling suitcase, st
 
 ---
 
-### No. 20: Olive Utility Streetwear Fashion Editorial
+### No. 18: Olive Utility Streetwear Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -832,7 +746,7 @@ The background features a textured light olive-green and beige studio wall decor
 
 ---
 
-### No. 21: Outfit of the Day Fashion Collage Poster
+### No. 19: Outfit of the Day Fashion Collage Poster
 
 #### 🖼️ Result Preview
 
@@ -880,7 +794,7 @@ DESIGN & DETAILS:
 
 ---
 
-### No. 22: Pakistani Embroidered Outfit Fashion Portrait
+### No. 20: Pakistani Embroidered Outfit Fashion Portrait
 
 #### 🖼️ Result Preview
 
@@ -915,7 +829,7 @@ Soft natural daylight, elegant indoor setting, light neutral background with blu
 
 ---
 
-### No. 23: Ruby Velvet Evening Gown Editorial
+### No. 21: Ruby Velvet Evening Gown Editorial
 
 #### 🖼️ Result Preview
 
@@ -948,7 +862,7 @@ A stunning ultra-realistic 8K luxury fashion editorial portrait of an elegant ad
 
 ---
 
-### No. 24: Tennis Apparel Luxury Campaign Poster
+### No. 22: Tennis Apparel Luxury Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -987,7 +901,7 @@ Give like this with different text
 
 ---
 
-### No. 25: Winter Patchwork Denim Fashion Editorial
+### No. 23: Winter Patchwork Denim Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -1024,7 +938,7 @@ The cardboard box features handwritten "FRAGILE" text with a heart. The backgrou
 
 ---
 
-### No. 26: Y2K Sneaker Fashion Editorial
+### No. 24: Y2K Sneaker Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -1071,7 +985,7 @@ OUTFIT:
 
 ---
 
-### No. 27: Y2K Streetwear Fashion Lookbook
+### No. 25: Y2K Streetwear Fashion Lookbook
 
 #### 🖼️ Result Preview
 
@@ -1108,7 +1022,7 @@ She wears a bright yellow Brazil national football jersey-style T-shirt with gre
 
 ---
 
-### No. 28: Y2K Track Pants Streetwear Campaign Poster
+### No. 26: Y2K Track Pants Streetwear Campaign Poster
 
 #### 🖼️ Result Preview
 
