@@ -41,11 +41,11 @@ GPT Image 2 is an AI image generation model. In fashion workflows, it can suppor
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 17 |
-| Image Prompts | 15 |
+| Total Prompts | 28 |
+| Image Prompts | 26 |
 | Video Prompts | 2 |
-| Product Categories | 6 |
-| Fashion Use Cases | 17 |
+| Product Categories | 7 |
+| Fashion Use Cases | 28 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -151,7 +151,40 @@ Create a luxury cinematic fashion film featuring an elegant female model wearing
 
 ---
 
-### No. 4: Cinematic editorial outdoor fashion photo with ribbed tank and beige trousers
+### No. 4: Chunky Sneakers Rooftop Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HSqh7IFaMAAgThh.jpg" width="460" alt="Chunky Sneakers Rooftop Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Shoes · Fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a 9:16 ultra-photorealistic fashion photograph of a stylish young blonde woman in a vibrant orange oversized cropped jacket, white fitted tank top, loose cream cargo pants and chunky white sneakers. She is crouching sideways on a bright orange urban rooftop ledge, with one sneaker extremely close to the camera creating exaggerated foreground perspective. Her body twists slightly away from the lens while she looks back over her shoulder with a playful confident expression. One hand grips the rooftop edge and the other casually adjusts her orange sunglasses. Wind blows through her hair and jacket. Shoot from a very low ground-level wide-angle perspective, dramatic depth, slightly tilted unconventional framing, strong foreground distortion, energetic candid movement. Behind her is a vivid cobalt-blue sky with large white clouds and colorful modern buildings with orange and coral accents. Extremely vibrant orange, blue and white color palette, punchy sunlight, deep natural shadows,
+```
+...
+
+**[View full prompt →](./cases/chunky-sneakers-rooftop-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Shoes
+- **Creator:** Cherry (@hey_am_cherry)
+- **Source:** [View original source](https://x.com/hey_am_cherry/status/2101670230556852685)
+
+---
+
+### No. 5: Cinematic editorial outdoor fashion photo with ribbed tank and beige trousers
 
 #### 🖼️ Result Preview
 
@@ -190,7 +223,7 @@ Behind her, a clear blue sky creates a clean, airy backdrop, complemented by mod
 
 ---
 
-### No. 5: Cobalt Tailored Set Summer Editorial
+### No. 6: Cobalt Tailored Set Summer Editorial
 
 #### 🖼️ Result Preview
 
@@ -231,7 +264,7 @@ One arm rests casually beside her near the handbag, while the other arm is relax
 
 ---
 
-### No. 6: Color-Block Multi-Outfit Campaign Poster
+### No. 7: Color-Block Multi-Outfit Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -270,7 +303,7 @@ PANEL 3 (green): Standing straight, arms relaxed, soft calm smile, emerald-green
 
 ---
 
-### No. 7: Embroidered Maxi Dress Forest Editorial
+### No. 8: Embroidered Maxi Dress Forest Editorial
 
 #### 🖼️ Result Preview
 
@@ -303,7 +336,7 @@ A beautiful young South Asian woman standing gracefully on a rustic wooden bridg
 
 ---
 
-### No. 8: Emerald Cable Knit Couture Editorial
+### No. 9: Emerald Cable Knit Couture Editorial
 
 #### 🖼️ Result Preview
 
@@ -340,7 +373,48 @@ Create an extraordinary, ultra-photorealistic luxury fashion editorial featuring
 
 ---
 
-### No. 9: Futuristic Black Performance Sneaker Ad
+### No. 10: Football Kit Sports Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYyJWDrakAA6JE7.jpg" width="460" alt="Football Kit Sports Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Sports fashion campaign advertisement · Image.
+
+#### 💬 Prompt Preview
+
+```
+.
+
+Create a premium, ultra-realistic sports fashion advertisement featuring a confident female football athlete with long dark braided hair, wearing a stylish red-and-white football jersey (number 10), matching shorts, white football socks with red stripes, and professional football cleats.
+
+Position a gigantic black-and-white football as a monumental sculptural element. The female athlete is seated casually on top of the oversized football, one knee raised and the other leg extended naturally, creating a powerful, confident editorial pose.
+
+Use a dramatic burnt-orange studio backdrop with enormous cream-colored typography reading “GAME ON” behind the athlete, extending almost edge-to-edge. On the right side, add neatly stacked text reading “PLAY / TRAIN / COMPETE / WIN”, accompanied by a subtle red graphic underline and a minimalist sports emblem.
+
+Place everything on a glossy reflective floor with realistic shadows, cinematic studio lighting, rich textures, and premium commercial pho
+```
+...
+
+**[View full prompt →](./cases/football-kit-sports-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Sports fashion campaign advertisement
+- **Content Category:** Campaign Poster
+- **Product Category:** Mixed Fashion
+- **Creator:** Smiling Khan (@AIwithkhan)
+- **Source:** [View original source](https://x.com/AIwithkhan/status/2129227747688128616)
+
+---
+
+### No. 11: Futuristic Black Performance Sneaker Ad
 
 #### 🖼️ Result Preview
 
@@ -379,7 +453,7 @@ The background transitions from deep charcoal to black with a subtle architectur
 
 ---
 
-### No. 10: Korean Outfit Board Catalog Animation
+### No. 12: Korean Outfit Board Catalog Animation
 
 #### ▶️ Video Preview
 
@@ -420,7 +494,7 @@ Create a clean, premium 8-second fashion infographic animation based on the outf
 
 ---
 
-### No. 11: Layered Knit Full-Body Fashion Editorial
+### No. 13: Layered Knit Full-Body Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -456,7 +530,7 @@ Photorealistic fashion photography, luxury editorial aesthetic, natural skin tex
 
 ---
 
-### No. 12: Leather Jacket Street Style Editorial
+### No. 14: Leather Jacket Street Style Editorial
 
 #### 🖼️ Result Preview
 
@@ -495,7 +569,7 @@ Natural bright daytime sunlight, realistic shadows, soft highlights, slightly wa
 
 ---
 
-### No. 13: Luxury Handbag Cinematic Product Commercial
+### No. 15: Luxury Handbag Cinematic Product Commercial
 
 #### ▶️ Video Preview
 
@@ -539,7 +613,7 @@ Transition into detailed macro shots showcasing the handbag’s exquisite crafts
 
 ---
 
-### No. 14: Luxury Menswear Half-Zip Campaign Editorial
+### No. 16: Luxury Menswear Half-Zip Campaign Editorial
 
 #### 🖼️ Result Preview
 
@@ -589,7 +663,105 @@ No artificial face enhancement, no AI-looking skin, no facial reconstruction and
 
 ---
 
-### No. 15: Luxury Travel Jumpsuit Fashion Portrait
+### No. 17: Luxury Streetwear Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HW5l6MtaIAE4QvR.jpg" width="460" alt="Luxury Streetwear Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Luxury streetwear editorial campaign · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create an absolutely breathtaking, world-class luxury fashion campaign photograph with the artistic direction of an elite international fashion house. The image must feel like a multimillion-dollar editorial production photographed for the cover story of VOGUE or a prestigious luxury fashion magazine.
+
+**1. THE MODEL — ICONIC PRESENCE**
+
+A stunning young adult female fashion model with naturally beautiful facial features, captivating expressive eyes, shoulder-length voluminous dark brunette hair styled in effortlessly elegant, soft textured waves. Authentic flawless-looking skin with visible natural pores and realistic fine details. Her expression is calm, confident, mysterious and subtly powerful.
+
+She looks directly into the camera with an unforgettable editorial gaze. Her beauty should feel sophisticated, natural and timeless rather than artificially enhanced.
+
+**2. THE POSE — SIGNATURE EDITORIAL COMPOSITION**
+
+She sits confidently on a beautifully sculpted oversized black leather d
+```
+...
+
+**[View full prompt →](./cases/luxury-streetwear-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury streetwear editorial campaign
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Aaqib ali (@AaqibVx)
+- **Source:** [View original source](https://x.com/AaqibVx/status/2120744547831660822)
+
+---
+
+### No. 18: Luxury Tailored Outfit Fashion Campaign
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HSRIgMAaYAAQfgV.jpg" width="460" alt="Luxury Tailored Outfit Fashion Campaign">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Luxury fashion campaign editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Vertical 2:3 ultra-photorealistic luxury fashion campaign photograph.
+
+Create a completely original high-end fashion campaign that feels like the debut visual identity of an experimental luxury fashion house.
+
+The scene should combine architectural sculpture, fashion photography, hidden portrait art, shallow reflective water, and warm cinematic sunlight.
+
+The result should feel expensive, artistic, mysterious, sophisticated, and highly original.
+
+It should look like a real professionally photographed luxury campaign rather than digital artwork.
+
+MAIN SUBJECT:
+
+A beautiful young adult woman stands as the clear hero of the composition.
+
+Place her in the lower-middle foreground surrounded by enormous sculptural architectural forms.
+
+She should remain large enough for her face, outfit, and body language to be clearly readable.
+
+Her natural proportions must remain realistic.
+
+She should feel physically present inside the environment rather than composited into it.
+
+HAIR:
+```
+...
+
+**[View full prompt →](./cases/luxury-tailored-outfit-fashion-campaign.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury fashion campaign editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Laraib Fatima‎ (@AiwithLariab)
+- **Source:** [View original source](https://x.com/AiwithLariab/status/2099883758518468756)
+
+---
+
+### No. 19: Luxury Travel Jumpsuit Fashion Portrait
 
 #### 🖼️ Result Preview
 
@@ -623,7 +795,92 @@ She is holding the handle of a premium brown designer-style rolling suitcase, st
 
 ---
 
-### No. 16: Pakistani Embroidered Outfit Fashion Portrait
+### No. 20: Olive Utility Streetwear Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HWvOn4zbwAE2XxZ.jpg" width="460" alt="Olive Utility Streetwear Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Streetwear · Vintage streetwear fashion portrait · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a hyper-realistic full-body vintage fashion portrait of the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length straight bob with soft bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+She stands casually with a confident relaxed posture, holding a vintage analog camera up to her face with both hands as if taking a photograph. She wears an oversized olive-green utility jacket over a graphic band T-shirt, light-wash high-waisted distressed denim jeans with slight knee rips, and tan suede platform ankle boots. Add layered necklaces and stacked bracelets on both wrists.
+
+The background features a textured light olive-green and beige studio wall decorated with pressed dried yellow and olive daisies, vintage handwritten letters, postcards, postage stamps, torn paper edges, and visible adhesive tape eff
+```
+...
+
+**[View full prompt →](./cases/olive-utility-streetwear-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Vintage streetwear fashion portrait
+- **Content Category:** Fashion Editorial
+- **Product Category:** Streetwear
+- **Creator:** Wareen AI 💟 (@Wareenaa)
+- **Source:** [View original source](https://x.com/Wareenaa/status/2120015247125959083)
+
+---
+
+### No. 21: Outfit of the Day Fashion Collage Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HWVlAnbaQAAf5ZF.jpg" width="460" alt="Outfit of the Day Fashion Collage Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Outfit editorial collage with a matching flat-lay moodboard · Image.
+
+#### 💬 Prompt Preview
+
+```
+Transform the uploaded photo into a stylish OUTFIT OF THE DAY editorial fashion collage in a vertical 3:4 composition.
+
+TOP SECTION (50%):
+Create a full-body, high-end fashion editorial photograph of the person wearing the exact outfit from the reference image. Preserve their facial identity, hairstyle, clothing, colors, accessories, shoes, and natural proportions. Use a clean, warm ivory studio background, soft natural lighting, and a relaxed fashion-model pose.
+
+BOTTOM SECTION (50%):
+Create a creative flat-lay fashion moodboard arranged on a large elegant ceramic plate. Display individual outfit components as realistic paper-cutout stickers with subtle white borders and soft shadows, including:
+- A cutout portrait of the person.
+- Top, trousers or skirt.
+- Shoes and socks.
+- Hat, bag, jewelry and accessories.
+- Any additional objects visible or relevant to the outfit.
+
+Arrange everything aesthetically inside the plate, as if presenting a complete outfit recipe.
+
+DESIGN & DETAILS:
+```
+...
+
+**[View full prompt →](./cases/outfit-of-the-day-fashion-collage-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Outfit editorial collage with a matching flat-lay moodboard
+- **Content Category:** Campaign Poster
+- **Product Category:** Full Outfit
+- **Creator:** Sairah (@Sairah_0)
+- **Source:** [View original source](https://x.com/Sairah_0/status/2118210300654821424)
+
+---
+
+### No. 22: Pakistani Embroidered Outfit Fashion Portrait
 
 #### 🖼️ Result Preview
 
@@ -658,7 +915,7 @@ Soft natural daylight, elegant indoor setting, light neutral background with blu
 
 ---
 
-### No. 17: Ruby Velvet Evening Gown Editorial
+### No. 23: Ruby Velvet Evening Gown Editorial
 
 #### 🖼️ Result Preview
 
@@ -689,6 +946,203 @@ A stunning ultra-realistic 8K luxury fashion editorial portrait of an elegant ad
 - **Creator:** Talia (@TaliaAariz)
 - **Source:** [View original source](https://x.com/TaliaAariz/status/2109274485366907362)
 
+---
+
+### No. 24: Tennis Apparel Luxury Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYqwCYcawAA8fJw.jpg" width="460" alt="Tennis Apparel Luxury Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Sports fashion campaign collage · Image.
+
+#### 💬 Prompt Preview
+
+```
+Cinematic sports fashion collage, 3-panel layout, top panel large hero shot of a female tennis athlete sitting confidently on an oversized tilted tennis racket, deep green luxury court backdrop, reflective glossy floor, bold oversized typography “PRECISION” in background, dramatic editorial lighting, ultra-clean composition, high-fashion athletic aesthetic
+
+bottom left panel: close-up portrait of the athlete with glowing skin, minimal makeup, soft light, text “FOCUS” and “FUEL” placed subtly
+
+bottom right panel: full-body crouched pose holding racket, strong posture, text “DISCIPLINE DRIVES DOMINANCE”, grid-based layout lines, premium sports branding feel
+
+consistent color grading, dark green and white palette, sharp details, cinematic shadows, luxury campaign style, 1: 1 aspect ratio
+Give like this with different text
+```
+
+**[View full prompt →](./cases/tennis-apparel-luxury-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Sports fashion campaign collage
+- **Content Category:** Campaign Poster
+- **Product Category:** Mixed Fashion
+- **Creator:** Aniya (@aniyaintel)
+- **Source:** [View original source](https://x.com/aniyaintel/status/2128707338840498346)
+
+---
+
+### No. 25: Winter Patchwork Denim Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HXTQ8TVbkAEHSUJ.jpg" width="460" alt="Winter Patchwork Denim Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Winter streetwear fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a hyper-realistic full-body winter scrapbook collage portrait of the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length straight bob with soft bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+She is seated sideways on a cardboard box with a relaxed, cozy posture, holding a pink iced strawberry boba drink topped with whipped cream in her left hand while cuddling a cute smiling strawberry plushie with her right arm. She wears a warm cream knitted turtleneck sweater underneath an oversized light-wash denim jacket decorated with colorful floral, gingham, polka-dot, and strawberry patchwork. Matching wide-leg patchwork denim jeans and chunky white platform sneakers complete her cozy winter streetwear look.
+
+The cardboard box features handwritten "FRAGILE" text with a heart. The background is made of
+```
+...
+
+**[View full prompt →](./cases/winter-patchwork-denim-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Winter streetwear fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Wareen AI 💟 (@Wareenaa)
+- **Source:** [View original source](https://x.com/Wareenaa/status/2122551075098284096)
+
+---
+
+### No. 26: Y2K Sneaker Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HTCEHWzaoAE9R-R.jpg" width="460" alt="Y2K Sneaker Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Shoes · Y2K sneaker-focused fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a high-quality full-body Y2K fashion editorial photograph of the same female character from the reference image.
+
+The character is sitting on a clean white studio floor in a relaxed, cute pose, leaning slightly forward while tying the bright neon-pink shoelaces of a chunky white sneaker. Her head is tilted slightly downward and she is looking at the shoe with a focused, gentle expression, subtly biting her lower lip in concentration.
+
+CHARACTER:
+- Young woman with short, wavy purple bob hair
+- Soft purple bangs framing the forehead
+- Cute pastel pink and purple hair clips
+- Natural fair skin with visible freckles across the cheeks and nose
+- Soft makeup, subtle eyeliner and natural pink lips
+- Keep the character's facial features, hairstyle, skin tone and overall identity consistent with the reference image
+
+OUTFIT:
+- Oversized white long-sleeved crew-neck sweatshirt
+- Cute colorful pastel Y2K graphic printed on the front
+```
+...
+
+**[View full prompt →](./cases/y2k-sneaker-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Y2K sneaker-focused fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Shoes
+- **Creator:** Wareen AI 💟 (@Wareenaa)
+- **Source:** [View original source](https://x.com/Wareenaa/status/2103326297758019608)
+
+---
+
+### No. 27: Y2K Streetwear Fashion Lookbook
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HSE3OX4bwAA_gMG.jpg" width="460" alt="Y2K Streetwear Fashion Lookbook">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Y2K streetwear fashion editorial and lookbook · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a hyper-realistic full-body luxury fashion editorial portrait of the same young adult female character from the reference image. Preserve her signature appearance exactly: vivid violet-purple chin-length blunt bob haircut with straight bangs, fair porcelain skin, natural freckles clearly visible across the nose and cheeks, soft delicate facial features, almond-shaped hazel/light-brown eyes, small straight nose, natural glossy lips, slim elegant physique, and youthful sophisticated appearance. Do not change her hairstyle or facial characteristics.
+
+She is standing confidently in a full-body fashion lookbook pose, facing the camera with a slight hip tilt. Her left hand rests naturally on her hip while her right arm extends downward holding a vintage worn skateboard upright by its nose. Her feet are slightly apart and her posture is relaxed but confident.
+
+She wears a bright yellow Brazil national football jersey-style T-shirt with green trim around the collar and sleeves, tucked n
+```
+...
+
+**[View full prompt →](./cases/y2k-streetwear-fashion-lookbook.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Y2K streetwear fashion editorial and lookbook
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Wareen AI 💟 (@Wareenaa)
+- **Source:** [View original source](https://x.com/Wareenaa/status/2099019639603024337)
+
+---
+
+### No. 28: Y2K Track Pants Streetwear Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HXDmfeuaEAAxVge.jpg" width="460" alt="Y2K Track Pants Streetwear Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Streetwear · Streetwear fashion campaign poster · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create a hyper-realistic 3D pop-out fashion poster featuring the same young adult female character from the reference image, preserving her signature vivid violet-purple chin-length bob with soft straight bangs, fair porcelain skin, natural freckles across her nose and cheeks, hazel/light-brown almond-shaped eyes, delicate facial features, glossy lips, and slim physique.
+
+Show her breaking out of a magazine poster frame in a dynamic low-angle full-body pose. One arm reaches forward toward the camera with an open hand while one leg is lifted prominently toward the viewer, creating an impressive 3D perspective effect. She wears a white crop top, an oversized white shirt loosely falling off her shoulders, high-waisted teal-green track pants with thick white side stripes, chunky white platform sneakers, slim white-framed retro sunglasses, and small hoop earrings.
+
+The background features a bright olive-green textured poster design with torn-paper edges and bold typography reading "STEP OUT
+```
+...
+
+**[View full prompt →](./cases/y2k-track-pants-streetwear-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2
+- **Media Type:** Image
+- **Fashion Use Case:** Streetwear fashion campaign poster
+- **Content Category:** Campaign Poster
+- **Product Category:** Streetwear
+- **Creator:** Wareen AI 💟 (@Wareenaa)
+- **Source:** [View original source](https://x.com/Wareenaa/status/2121448867476676692)
+
 ## 🧩 Browse Fashion Prompts by Category
 
 Explore GPT Image 2 fashion prompts for product photography, campaign creatives, fashion lookbooks, handbag and footwear advertising, AI fashion model imagery, and other e-commerce use cases.
@@ -707,6 +1161,8 @@ Discover a fashion prompt → review the result → open the complete prompt →
 - [Kling 4.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-kling-4-fashion-prompts)
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
 - [Seedance 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-5-fashion-prompts)
+- [GPT Image 2.6 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-6-fashion-prompts)
+- [Seedance 2.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-seedance-2-0-fashion-prompts)
 
 ## 📚 Source & Attribution
 

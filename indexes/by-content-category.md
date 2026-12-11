@@ -12,20 +12,31 @@ Explore prompts by their primary fashion output type.
 
 - [Luxury Handbag Cinematic Product Commercial](../cases/luxury-handbag-cinematic-product-commercial.md)
 
-### Fashion Editorial (7)
+### Fashion Editorial (14)
 
 - [90s Grunge Layered Outfit Editorial](../cases/90s-grunge-layered-outfit-editorial.md)
 - [Burgundy Leather Trench Gown Editorial](../cases/burgundy-leather-trench-gown-editorial.md)
+- [Chunky Sneakers Rooftop Fashion Editorial](../cases/chunky-sneakers-rooftop-fashion-editorial.md)
 - [Cobalt Tailored Set Summer Editorial](../cases/cobalt-tailored-set-summer-editorial.md)
 - [Emerald Cable Knit Couture Editorial](../cases/emerald-cable-knit-couture-editorial.md)
 - [Layered Knit Full-Body Fashion Editorial](../cases/layered-knit-full-body-fashion-editorial.md)
 - [Leather Jacket Street Style Editorial](../cases/leather-jacket-street-style-editorial.md)
 - [Luxury Menswear Half-Zip Campaign Editorial](../cases/luxury-menswear-half-zip-campaign-editorial.md)
+- [Luxury Streetwear Fashion Editorial](../cases/luxury-streetwear-fashion-editorial.md)
+- [Luxury Tailored Outfit Fashion Campaign](../cases/luxury-tailored-outfit-fashion-campaign.md)
+- [Olive Utility Streetwear Fashion Editorial](../cases/olive-utility-streetwear-fashion-editorial.md)
+- [Winter Patchwork Denim Fashion Editorial](../cases/winter-patchwork-denim-fashion-editorial.md)
+- [Y2K Sneaker Fashion Editorial](../cases/y2k-sneaker-fashion-editorial.md)
+- [Y2K Streetwear Fashion Lookbook](../cases/y2k-streetwear-fashion-lookbook.md)
 
-### Campaign Poster (2)
+### Campaign Poster (6)
 
 - [Apple-inspired luxury fashion campaign poster with model and flatlay](../cases/apple-inspired-luxury-fashion-campaign-poster-with-model-and-flatlay.md)
 - [Color-Block Multi-Outfit Campaign Poster](../cases/color-block-multi-outfit-campaign-poster.md)
+- [Football Kit Sports Campaign Poster](../cases/football-kit-sports-campaign-poster.md)
+- [Outfit of the Day Fashion Collage Poster](../cases/outfit-of-the-day-fashion-collage-poster.md)
+- [Tennis Apparel Luxury Campaign Poster](../cases/tennis-apparel-luxury-campaign-poster.md)
+- [Y2K Track Pants Streetwear Campaign Poster](../cases/y2k-track-pants-streetwear-campaign-poster.md)
 
 ### Fashion Portrait (4)
 

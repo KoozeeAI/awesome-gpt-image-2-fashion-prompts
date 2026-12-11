@@ -1,5 +1,5 @@
 {
-  "case_count": 17,
+  "case_count": 28,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -33,6 +33,17 @@
       "raw_model": "GPT Image 2",
       "source_path": "cases/burgundy-leather-trench-gown-editorial.md",
       "title": "Burgundy Leather Trench Gown Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Fashion editorial",
+      "filename": "chunky-sneakers-rooftop-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Shoes",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/chunky-sneakers-rooftop-fashion-editorial.md",
+      "title": "Chunky Sneakers Rooftop Fashion Editorial"
     },
     {
       "content_category": "Not specified",
@@ -88,6 +99,17 @@
       "raw_model": "GPT Image 2",
       "source_path": "cases/emerald-cable-knit-couture-editorial.md",
       "title": "Emerald Cable Knit Couture Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Sports fashion campaign advertisement",
+      "filename": "football-kit-sports-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/football-kit-sports-campaign-poster.md",
+      "title": "Football Kit Sports Campaign Poster"
     },
     {
       "content_category": "Product Photo",
@@ -156,6 +178,28 @@
       "title": "Luxury Menswear Half-Zip Campaign Editorial"
     },
     {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Luxury streetwear editorial campaign",
+      "filename": "luxury-streetwear-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/luxury-streetwear-fashion-editorial.md",
+      "title": "Luxury Streetwear Fashion Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Luxury fashion campaign editorial",
+      "filename": "luxury-tailored-outfit-fashion-campaign.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/luxury-tailored-outfit-fashion-campaign.md",
+      "title": "Luxury Tailored Outfit Fashion Campaign"
+    },
+    {
       "content_category": "Fashion Portrait",
       "fashion_use_case": "Luxury travel editorial outfit styling with fabric-realistic jumpsuit and coat",
       "filename": "luxury-travel-jumpsuit-fashion-portrait.md",
@@ -165,6 +209,28 @@
       "raw_model": "GPT Image 2",
       "source_path": "cases/luxury-travel-jumpsuit-fashion-portrait.md",
       "title": "Luxury Travel Jumpsuit Fashion Portrait"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Vintage streetwear fashion portrait",
+      "filename": "olive-utility-streetwear-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Streetwear",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/olive-utility-streetwear-fashion-editorial.md",
+      "title": "Olive Utility Streetwear Fashion Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Outfit editorial collage with a matching flat-lay moodboard",
+      "filename": "outfit-of-the-day-fashion-collage-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Full Outfit",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/outfit-of-the-day-fashion-collage-poster.md",
+      "title": "Outfit of the Day Fashion Collage Poster"
     },
     {
       "content_category": "Fashion Portrait",
@@ -187,6 +253,61 @@
       "raw_model": "GPT Image 2",
       "source_path": "cases/ruby-velvet-evening-gown-editorial.md",
       "title": "Ruby Velvet Evening Gown Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Sports fashion campaign collage",
+      "filename": "tennis-apparel-luxury-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/tennis-apparel-luxury-campaign-poster.md",
+      "title": "Tennis Apparel Luxury Campaign Poster"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Winter streetwear fashion editorial",
+      "filename": "winter-patchwork-denim-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/winter-patchwork-denim-fashion-editorial.md",
+      "title": "Winter Patchwork Denim Fashion Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Y2K sneaker-focused fashion editorial",
+      "filename": "y2k-sneaker-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Shoes",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/y2k-sneaker-fashion-editorial.md",
+      "title": "Y2K Sneaker Fashion Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Y2K streetwear fashion editorial and lookbook",
+      "filename": "y2k-streetwear-fashion-lookbook.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/y2k-streetwear-fashion-lookbook.md",
+      "title": "Y2K Streetwear Fashion Lookbook"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Streetwear fashion campaign poster",
+      "filename": "y2k-track-pants-streetwear-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2",
+      "product_category": "Streetwear",
+      "raw_model": "GPT Image 2",
+      "source_path": "cases/y2k-track-pants-streetwear-campaign-poster.md",
+      "title": "Y2K Track Pants Streetwear Campaign Poster"
     }
   ],
   "generated_from": "KoozeeAI/ai-fashion-prompts",

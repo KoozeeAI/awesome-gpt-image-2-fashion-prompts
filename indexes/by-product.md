@@ -10,15 +10,22 @@ Explore prompts by the fashion product featured in each case.
 - [Embroidered Maxi Dress Forest Editorial](../cases/embroidered-maxi-dress-forest-editorial.md)
 - [Ruby Velvet Evening Gown Editorial](../cases/ruby-velvet-evening-gown-editorial.md)
 
-### Shoes (1)
+### Streetwear (2)
 
+- [Olive Utility Streetwear Fashion Editorial](../cases/olive-utility-streetwear-fashion-editorial.md)
+- [Y2K Track Pants Streetwear Campaign Poster](../cases/y2k-track-pants-streetwear-campaign-poster.md)
+
+### Shoes (3)
+
+- [Chunky Sneakers Rooftop Fashion Editorial](../cases/chunky-sneakers-rooftop-fashion-editorial.md)
 - [Futuristic Black Performance Sneaker Ad](../cases/futuristic-black-performance-sneaker-ad.md)
+- [Y2K Sneaker Fashion Editorial](../cases/y2k-sneaker-fashion-editorial.md)
 
 ### Handbag (1)
 
 - [Luxury Handbag Cinematic Product Commercial](../cases/luxury-handbag-cinematic-product-commercial.md)
 
-### Full Outfit (9)
+### Full Outfit (10)
 
 - [90s Grunge Layered Outfit Editorial](../cases/90s-grunge-layered-outfit-editorial.md)
 - [Cobalt Tailored Set Summer Editorial](../cases/cobalt-tailored-set-summer-editorial.md)
@@ -28,12 +35,19 @@ Explore prompts by the fashion product featured in each case.
 - [Leather Jacket Street Style Editorial](../cases/leather-jacket-street-style-editorial.md)
 - [Luxury Menswear Half-Zip Campaign Editorial](../cases/luxury-menswear-half-zip-campaign-editorial.md)
 - [Luxury Travel Jumpsuit Fashion Portrait](../cases/luxury-travel-jumpsuit-fashion-portrait.md)
+- [Outfit of the Day Fashion Collage Poster](../cases/outfit-of-the-day-fashion-collage-poster.md)
 - [Pakistani Embroidered Outfit Fashion Portrait](../cases/pakistani-embroidered-outfit-fashion-portrait.md)
 
-### Mixed Fashion (2)
+### Mixed Fashion (8)
 
 - [Apple-inspired luxury fashion campaign poster with model and flatlay](../cases/apple-inspired-luxury-fashion-campaign-poster-with-model-and-flatlay.md)
 - [Color-Block Multi-Outfit Campaign Poster](../cases/color-block-multi-outfit-campaign-poster.md)
+- [Football Kit Sports Campaign Poster](../cases/football-kit-sports-campaign-poster.md)
+- [Luxury Streetwear Fashion Editorial](../cases/luxury-streetwear-fashion-editorial.md)
+- [Luxury Tailored Outfit Fashion Campaign](../cases/luxury-tailored-outfit-fashion-campaign.md)
+- [Tennis Apparel Luxury Campaign Poster](../cases/tennis-apparel-luxury-campaign-poster.md)
+- [Winter Patchwork Denim Fashion Editorial](../cases/winter-patchwork-denim-fashion-editorial.md)
+- [Y2K Streetwear Fashion Lookbook](../cases/y2k-streetwear-fashion-lookbook.md)
 
 ### Not specified (1)
 
