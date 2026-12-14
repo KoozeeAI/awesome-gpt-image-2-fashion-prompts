@@ -4,7 +4,7 @@ Explore curated GPT Image 2 fashion prompts for apparel campaigns, fashion produ
 
 Browse visual examples here, then open each Case page for the complete, unchanged Original Prompt.
 
-**[Explore GPT Image 2 fashion prompts on KOOZEE →](https://koozee.ai/prompts/gpt-image-2)**
+**[GPT Image 2 Fashion Prompt Library](https://koozee.ai/prompts/gpt-image-2)**
 
 ## 📚 Table of Contents
 
@@ -1069,8 +1069,13 @@ Explore GPT Image 2 fashion prompts for product photography, campaign creatives,
 
 Discover a fashion prompt → review the result → open the complete prompt → create with KOOZEE.
 
+- [GPT Image 2 AI Image Generator](https://koozee.ai/tools/gpt-image-2)
+- [Explore KOOZEE](https://koozee.ai/)
+- [Start Creating](https://koozee.ai/app)
+
 ## 🔗 More Prompt Libraries
 
+- [Nano Banana 3 Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-3-fashion-prompts)
 - [Nano Banana Pro Fashion Prompts](https://github.com/KoozeeAI/awesome-nano-banana-pro-fashion-prompts)
 - [Kling 4.0 Fashion Prompts](https://github.com/KoozeeAI/awesome-kling-4-fashion-prompts)
 - [GPT Image 2.5 Fashion Prompts](https://github.com/KoozeeAI/awesome-gpt-image-2-5-fashion-prompts)
